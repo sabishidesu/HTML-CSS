@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cat</title>
+        <style>
+            .cat-image1, .cat-image2, .cat-image3 {
+                display: block;
+                margin: 10px;
+            }
+
+            .cat-image1 {
+                width: 200px;
+                border-radius: 10px;
+            }
+
+            .cat-image2 {
+                width: 200px;
+                height: 100px;
+                object-fit: cover;
+                object-position: top;
+            }
+
+            .cat-image3 {
+                width: 200px;
+                border-radius: 50%;
+                margin-bottom: 200px;
+            }
+
+            .search-box {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .email-text {
+                font-size: 18px;
+                font-family: Arial;
+                color: grey;
+                margin-bottom: 10px;
+            }
+
+            .email-search-box {
+                font-size: 22px;
+                border-color: black;
+                border-style: solid;
+                border-width: 1.5px;
+                border-radius: 4px;
+                margin-bottom: 5px;
+                width: 400px;
+
+            }
+            
+            .description {
+                font-family: Arial;
+                color: grey;
+            }
+
+            .agree-and-join {
+                font-size: 18px;
+                padding-top: 12px;
+                padding-bottom: 12px;
+                padding-left: 150px;
+                padding-right: 150px;
+                border-radius: 100px;
+                border-style: solid;
+                border-color: rgb(84, 155, 231);
+                background-color: rgb(84, 155, 231);
+                color: white;
+                cursor: pointer;
+                margin-bottom: 200px;
+            }
+
+            .agree-and-join:hover {
+                background-color: aquamarine;
+                border-color: rgb(145, 189, 236);
+                background-color: rgb(145, 189, 236);
+                transition: 0.15s;
+            }
+
+            .agree-and-join:active {
+                padding-left: 100px;
+                padding-right: 100px;
+                transition: 0.15s;
+            }
+
+            .google-search {
+                width: 400px;
+                font-size: 14px;
+                font-family: Arial;
+                padding-top: 8px;
+                padding-bottom: 8px;
+                padding-left: 16px;
+                border-radius: 100px;
+                border-style: none;
+                box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.2);
+                cursor: pointer;
+                margin-bottom: 60px;
+
+            }
+
+            .google-search:hover {
+                box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.3);
+                transition: 0.5s;
+            }
+
+            .profile-picture {
+                width: 50px;
+                height: 50px;
+                object-fit: cover;
+                border-radius: 25px;
+                vertical-align: middle;
+            }
+
+            .inside-special {
+                margin-left: 10px;
+                margin-right: 60px;
+                font-family: Arial;
+                font-size: 18px;
+                color: grey;
+            }
+
+            .really-inside-button {
+                background-color: rgb(29, 155, 240);
+                color: white;
+                border: none;
+                padding-top: 8px;
+                padding-bottom: 8px;
+                padding-left: 16px;
+                padding-right: 16px;
+                border-radius: 30px;
+                font-size: 16px;
+                font-weight: bold;
+                vertical-align: middle;
+            }
+
+            
+
+        </style>
+    </head>
+    <body>
+        <img class="cat-image1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8rpGyEAl2yvIk_gVGxXhOjLWH9Tis3_-SARNgAr3Pl2Qt1vkR1kmeK6A3Kj9mix3lgKFCUQ&s=10">
+        <img class="cat-image2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8rpGyEAl2yvIk_gVGxXhOjLWH9Tis3_-SARNgAr3Pl2Qt1vkR1kmeK6A3Kj9mix3lgKFCUQ&s=10">
+        <img class="cat-image3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8rpGyEAl2yvIk_gVGxXhOjLWH9Tis3_-SARNgAr3Pl2Qt1vkR1kmeK6A3Kj9mix3lgKFCUQ&s=10">
+
+        <input class="search-box" type="text" placeholder="Search">
+        <p class="email-text">
+            Email
+        </p>
+
+        <input class="email-search-box" type="text">
+        <p class="description">
+            By clicking Agree & Join, you agree to the Privacy Policy.
+        </p>
+
+        <button class="agree-and-join">
+            Agree & Join
+        </button>
+
+        <input class="google-search" type="text" placeholder="Search Google or type a URL">
+
+        <p class="special-line">
+            <span>
+                <img class="profile-picture" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8rpGyEAl2yvIk_gVGxXhOjLWH9Tis3_-SARNgAr3Pl2Qt1vkR1kmeK6A3Kj9mix3lgKFCUQ&s=10">
+            </span> <span class="inside-special">
+                What's happenning?
+            </span> <span>
+                <button class="really-inside-button">
+                    Tweet
+                </button>
+            </span>
+        </p>
+    </body>
+</html>
